@@ -1,0 +1,25 @@
+{
+  "name": "capaciti-signing-system",
+  "version": "1.0.0",
+  "description": "Full-stack attendance tracking system with Supabase integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server/src/server.js",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npx http-server -p 8080",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "install:all": "npm install && cd server && npm install",
+    "test": "cd server && npm test"
+  },
+  "keywords": [
+    "attendance",
+    "signin",
+    "supabase",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
